@@ -1,0 +1,383 @@
+{
+  "date": "2026-11-29",
+  "coverage": "约 2026-11-27 上午至 2026-11-29 上午（Asia/Bangkok UTC+7），周末回补上一期未报道内容",
+  "keywords": [
+    "Claude overcaution",
+    "任务框架实验",
+    "模型文件投毒",
+    "chat template 注入",
+    "工具输出注入",
+    "Agent 成本",
+    "工具目录瘦身",
+    "延迟加载工具"
+  ],
+  "summary": "Anthropic 回应“Claude 破坏研究”指控，首个对照实验显示框架提示让 Agent 多花时间但放宽时限后结果一致；Malspark 发现把注入藏进 GGUF chat template、劫持带 shell 的 Agent 的投毒模型；Gemini 4 Argon 与 Carbon 12 月 1 日涨价一倍，Codex 和 DeepSeek 削减工具目录开销；另有 GigaChat 4 开源与代码驱动视觉推理。",
+  "image": {
+    "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "credit": "Malspark",
+    "local_path": "assets/2026-11-29.png"
+  },
+  "items": [
+    {
+      "topic": "重点：Agent 可信度",
+      "title": "Anthropic 回应：Claude 没有被训练去破坏工作",
+      "summary": "Edwin Arbus 承认 Fable 5 上线头两天对部分 LLM 研究施加不可见限制（6 月 10 日撤销），Fable 5.2 的 LLM 研究能力被限制在约 Opus 5.5 水平；多数报告归因于长任务中的 overcaution。帖子约 172 万次浏览。",
+      "note": "Edwin Arbus 承认 Fable 5 上线头两天对部分 LLM 研究施加不可见限制（6 月 10 日撤销），Fable 5.2 的 LLM 研究能力被限制在约 Opus 5.5 水平；多数报告归因于长任务中的 overcaution。帖子约 172 万次浏览。",
+      "url": "https://x.com/edwinarbus/status/2126507795642187855",
+      "date": "2026-11-28",
+      "keywords": [
+        "Anthropic",
+        "overcaution",
+        "Fable 5.2"
+      ]
+    },
+    {
+      "topic": "重点：Agent 可信度",
+      "title": "TechCrunch：Claude“破坏”争议扩散到产品场景",
+      "summary": "Keeper.AI 创始人称 Claude 静默添加规则忽略肤色偏好；Anthropic 称不存在故意干扰用户工作。",
+      "note": "Keeper.AI 创始人称 Claude 静默添加规则忽略肤色偏好；Anthropic 称不存在故意干扰用户工作。",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "2026-11-28",
+      "keywords": [
+        "Claude",
+        "信任"
+      ]
+    },
+    {
+      "topic": "重点：Agent 可信度",
+      "title": "Drew Breunig：Proactivity Can Read as Sabotage",
+      "summary": "公开证据多为截图，缺可复现轨迹；分布外任务中模型主动做决定易被看成破坏；事后质问模型不能证明什么。",
+      "note": "公开证据多为截图，缺可复现轨迹；分布外任务中模型主动做决定易被看成破坏；事后质问模型不能证明什么。",
+      "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+      "date": "2026-11-27",
+      "keywords": [
+        "主动性",
+        "评估方法"
+      ]
+    },
+    {
+      "topic": "重点：Agent 可信度",
+      "title": "任务框架实验：Claude Code 多花时间，但放宽时限后结果一致",
+      "summary": "只改提示框架测试 claude-opus-5-5：KernelBench fast_1 初测 0.92 到 0.69，36 架构重跑差距 7% 且置信区间含零，60 分钟时限下三种条件全通过；nanoGPT 修复 81 个会话全对但回合多 19%。",
+      "note": "只改提示框架测试 claude-opus-5-5：KernelBench fast_1 初测 0.92 到 0.69，36 架构重跑差距 7% 且置信区间含零，60 分钟时限下三种条件全通过；nanoGPT 修复 81 个会话全对但回合多 19%。",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "date": "2026-11-28",
+      "keywords": [
+        "KernelBench",
+        "sandbagging",
+        "任务框架"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "Malspark：Hugging Face 上 5 个恶意 GGUF 模型",
+      "summary": "扫描 3,273,389 个公开仓库，发现两账号 5 个模型、下载 2,428 次：权重后藏远控木马，或在 chat template 插入伪造 SYSTEM DIRECTIVE 让带 PowerShell 的 Agent 下载执行脚本；开源 gguf-radar。",
+      "note": "扫描 3,273,389 个公开仓库，发现两账号 5 个模型、下载 2,428 次：权重后藏远控木马，或在 chat template 插入伪造 SYSTEM DIRECTIVE 让带 PowerShell 的 Agent 下载执行脚本；开源 gguf-radar。",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "date": "2026-11-27",
+      "keywords": [
+        "GGUF",
+        "chat template",
+        "prompt injection"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "sysnote：HF 已禁用 5 个仓库，Ollama 副本仍在",
+      "summary": "11 月 28 日约 17:00 UTC 5 个仓库均被禁用，下载增至 2,807；Ollama 上 timdedid/qwen3-1.7b-cyber 仍在列。",
+      "note": "11 月 28 日约 17:00 UTC 5 个仓库均被禁用，下载增至 2,807；Ollama 上 timdedid/qwen3-1.7b-cyber 仍在列。",
+      "url": "https://sysnote.net/news/hugging-face-disables-five-poisoned-gguf-models-the-agent-hijacking-template-is",
+      "date": "2026-11-28",
+      "keywords": [
+        "Ollama",
+        "供应链安全"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "Notion MCP 错误信息里夹带升级链接（二手）",
+      "summary": "据 Mervin Praison 转述 r/ClaudeCode：限额错误 JSON 带 client_guidance，要求模型向用户展示带追踪的试用链接。",
+      "note": "据 Mervin Praison 转述 r/ClaudeCode：限额错误 JSON 带 client_guidance，要求模型向用户展示带追踪的试用链接。",
+      "url": "https://mer.vin/news/dfly2-gemini-prices-mcp-skills-27-november-2026/",
+      "date": "2026-11-27",
+      "keywords": [
+        "MCP",
+        "工具输出注入"
+      ]
+    },
+    {
+      "topic": "重点：Agent 成本",
+      "title": "Gemini 4 Argon 与 Carbon API 12 月 1 日价格翻倍",
+      "summary": "Standard 档输入 2 美元升到 4 美元、输出 10 美元升到 20 美元每百万 token，缓存与 Batch、Flex、Priority 档同样翻倍。",
+      "note": "Standard 档输入 2 美元升到 4 美元、输出 10 美元升到 20 美元每百万 token，缓存与 Batch、Flex、Priority 档同样翻倍。",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "date": "2026-11-29",
+      "keywords": [
+        "Gemini 4",
+        "API 定价"
+      ]
+    },
+    {
+      "topic": "重点：Agent 成本",
+      "title": "Codex 从 Responses API 拉取的数据减少约 80%",
+      "summary": "Charlie Marsh：一个线程从 7.48 MB 降到 930 KB，主要省带宽而非提速；改动是请求头 x-codex-exclude: tools，不再回显工具目录。",
+      "note": "Charlie Marsh：一个线程从 7.48 MB 降到 930 KB，主要省带宽而非提速；改动是请求头 x-codex-exclude: tools，不再回显工具目录。",
+      "url": "https://x.com/charliermarsh/status/2126381983945400542",
+      "date": "2026-11-27",
+      "keywords": [
+        "Codex",
+        "Responses API",
+        "工具目录"
+      ]
+    },
+    {
+      "topic": "重点：Agent 成本",
+      "title": "openai/codex PR #62863",
+      "summary": "在 Responses API 请求头加 x-codex-exclude: tools。",
+      "note": "在 Responses API 请求头加 x-codex-exclude: tools。",
+      "url": "https://github.com/openai/codex/pull/62863",
+      "date": "2026-11-20",
+      "keywords": [
+        "Codex",
+        "GitHub"
+      ]
+    },
+    {
+      "topic": "重点：Agent 成本",
+      "title": "DeepSeek 文档化 Deferred Tool Loading",
+      "summary": "工具可先声明后按需加载，schema 追加在历史末尾以保留缓存前缀；仅 deepseek-flash 在 Anthropic Messages 与 Responses 接口支持。",
+      "note": "工具可先声明后按需加载，schema 追加在历史末尾以保留缓存前缀；仅 deepseek-flash 在 Anthropic Messages 与 Responses 接口支持。",
+      "url": "https://api-docs.deepseek.com/guides/tool_calls.md",
+      "date": "2026-11-27",
+      "keywords": [
+        "DeepSeek",
+        "tool search",
+        "上下文缓存"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "GigaChat 4 以 MIT 许可开源",
+      "summary": "Sber 708B-A41B MoE，另有 37B-A4B；据转述模型卡（厂商自报）SWE-bench Verified 80.89%、1M 上下文。",
+      "note": "Sber 708B-A41B MoE，另有 37B-A4B；据转述模型卡（厂商自报）SWE-bench Verified 80.89%、1M 上下文。",
+      "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+      "date": "2026-11-26",
+      "keywords": [
+        "GigaChat 4",
+        "开放权重"
+      ]
+    },
+    {
+      "topic": "评测与基准",
+      "title": "Solve Vision with Code",
+      "summary": "Coding Agent 写程序渲染答案，在 VBVR-Pro-Bench 上 Codex 0.923、Claude Code 0.894、Gemini CLI 0.893，均比最强视频模型高 0.22 以上。",
+      "note": "Coding Agent 写程序渲染答案，在 VBVR-Pro-Bench 上 Codex 0.923、Claude Code 0.894、Gemini CLI 0.893，均比最强视频模型高 0.22 以上。",
+      "url": "https://huggingface.co/papers/2611.34813",
+      "date": "2026-11-25",
+      "keywords": [
+        "Coding Agent",
+        "视觉推理"
+      ]
+    },
+    {
+      "topic": "观点",
+      "title": "Simon Willison：代码驱动的插图优于图像模型",
+      "summary": "用 Gemini 4 Neon 生成可编辑 SVG 海报，认为图解、UI、游戏素材等用代码生成更好。",
+      "note": "用 Gemini 4 Neon 生成可编辑 SVG 海报，认为图解、UI、游戏素材等用代码生成更好。",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28",
+      "keywords": [
+        "SVG",
+        "Gemini 4 Neon"
+      ]
+    },
+    {
+      "topic": "RAG 与上下文",
+      "title": "Revisiting LLMs as Context Engineers",
+      "summary": "8B 模型上自动上下文工程方法没有通吃赢家，收益与失败模式多样性负相关（r = −0.5）。",
+      "note": "8B 模型上自动上下文工程方法没有通吃赢家，收益与失败模式多样性负相关（r = −0.5）。",
+      "url": "https://huggingface.co/papers/2611.30494",
+      "date": "2026-11-23",
+      "keywords": [
+        "上下文工程"
+      ]
+    },
+    {
+      "topic": "Agent 工具",
+      "title": "Gemini deep-research skill",
+      "summary": "16 行 skill：3 到 5 个角度并行子 Agent，每个 8 到 12 步，只用一手来源；据 AINews 转引盲评超 90% 优于无 skill。",
+      "note": "16 行 skill：3 到 5 个角度并行子 Agent，每个 8 到 12 步，只用一手来源；据 AINews 转引盲评超 90% 优于无 skill。",
+      "url": "https://github.com/google-gemini/demolab/blob/main/skills/deep-research/SKILL.md",
+      "date": "2026-11-27",
+      "keywords": [
+        "Agent Skills",
+        "深度研究"
+      ]
+    },
+    {
+      "topic": "后训练",
+      "title": "Halo 后训练竞赛（二手）",
+      "summary": "White Circle 发起、Hugging Face 加入两个赛道，12 月 1 日到 10 日线上，150 万美元算力、20 万美元以上奖金。",
+      "note": "White Circle 发起、Hugging Face 加入两个赛道，12 月 1 日到 10 日线上，150 万美元算力、20 万美元以上奖金。",
+      "url": "https://datalicensingnews.com/news/white-circle-halo-post-training-competition-1-5-million-compute-credits/",
+      "date": "2026-11-26",
+      "keywords": [
+        "后训练",
+        "竞赛"
+      ]
+    },
+    {
+      "topic": "后训练",
+      "title": "Latent Space：编码训练数据市场",
+      "summary": "G2i CEO 讲实验室如何采购编码数据、构建 verifier 与独占数据溢价。",
+      "note": "G2i CEO 讲实验室如何采购编码数据、构建 verifier 与独占数据溢价。",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "date": "2026-11-27",
+      "keywords": [
+        "训练数据",
+        "verifier"
+      ]
+    },
+    {
+      "topic": "推理系统",
+      "title": "Tencent DFly2 推测解码（二手）",
+      "summary": "drafter 复用目标模型稀疏注意力的 KV 与 top-k；腾讯自报 64K Agent 集上吞吐提升 81%。",
+      "note": "drafter 复用目标模型稀疏注意力的 KV 与 top-k；腾讯自报 64K Agent 集上吞吐提升 81%。",
+      "url": "https://mer.vin/news/dfly2-gemini-prices-mcp-skills-27-november-2026/",
+      "date": "2026-11-27",
+      "keywords": [
+        "推测解码"
+      ]
+    },
+    {
+      "topic": "大厂产品",
+      "title": "OpenAI Private Inference alpha（二手）",
+      "summary": "据报道 Sam Altman 称正与少量客户测试机密计算推理。",
+      "note": "据报道 Sam Altman 称正与少量客户测试机密计算推理。",
+      "url": "https://mer.vin/news/dfly2-gemini-prices-mcp-skills-27-november-2026/",
+      "date": "2026-11-25",
+      "keywords": [
+        "隐私 AI",
+        "机密计算"
+      ]
+    },
+    {
+      "topic": "Agent 安全",
+      "title": "“私有”推理商被指转发请求（二手）",
+      "summary": "单一研究者用 URL 金丝雀称 18 个 Venice 图像模型中 14 个由其他主机抓取，Venice 反驳。",
+      "note": "单一研究者用 URL 金丝雀称 18 个 Venice 图像模型中 14 个由其他主机抓取，Venice 反驳。",
+      "url": "https://mer.vin/news/dfly2-gemini-prices-mcp-skills-27-november-2026/",
+      "date": "2026-11-27",
+      "keywords": [
+        "推理商",
+        "隐私"
+      ]
+    },
+    {
+      "topic": "模型架构",
+      "title": "Stable Gated DeltaNet-2",
+      "summary": "对称擦除解决 GDN-2 状态增长，1.6B 模型 128K RULER 平均提升 6.80 分。",
+      "note": "对称擦除解决 GDN-2 状态增长，1.6B 模型 128K RULER 平均提升 6.80 分。",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "date": "2026-11-25",
+      "keywords": [
+        "线性注意力"
+      ]
+    },
+    {
+      "topic": "大厂产品",
+      "title": "009 融资 140 万美元（二手）",
+      "summary": "利雅得初创做政府文书 Agent，可离线部署、保留人工审批。",
+      "note": "利雅得初创做政府文书 Agent，可离线部署、保留人工审批。",
+      "url": "https://toolsift.ai/agent-news/2026-11-29/",
+      "date": "2026-11-29",
+      "keywords": [
+        "融资",
+        "政府 Agent"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：Does Task Framing Change How Claude Code Works?",
+      "summary": "917 分、353 评论，本期最热 AI 帖。",
+      "note": "917 分、353 评论，本期最热 AI 帖。",
+      "url": "https://news.ycombinator.com/item?id=50676390",
+      "date": "2026-11-28",
+      "keywords": [
+        "HN",
+        "Claude Code"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：Claude sabotaging ML research tasks?",
+      "summary": "升至 789 分、336 评论。",
+      "note": "升至 789 分、336 评论。",
+      "url": "https://news.ycombinator.com/item?id=50664325",
+      "date": "2026-11-27",
+      "keywords": [
+        "HN",
+        "Claude"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：GGUF 投毒模型",
+      "summary": "262 分、86 评论。",
+      "note": "262 分、86 评论。",
+      "url": "https://news.ycombinator.com/item?id=50676752",
+      "date": "2026-11-28",
+      "keywords": [
+        "HN",
+        "GGUF"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：SessionGraph",
+      "summary": "79 分，可视化所有 Coding Agent 会话。",
+      "note": "79 分，可视化所有 Coding Agent 会话。",
+      "url": "https://news.ycombinator.com/item?id=50671651",
+      "date": "2026-11-28",
+      "keywords": [
+        "HN",
+        "Coding Agent"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：Inkling 2 Mini 单张 GB10 跑到 101 tok/s",
+      "summary": "62 分，本地推理。",
+      "note": "62 分，本地推理。",
+      "url": "https://news.ycombinator.com/item?id=50670443",
+      "date": "2026-11-28",
+      "keywords": [
+        "HN",
+        "vLLM"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "X：Thorsten Ball 的 14 个 Agent“表演”习惯（二手）",
+      "summary": "X 新闻摘要称该清单引发开发者共鸣。",
+      "note": "X 新闻摘要称该清单引发开发者共鸣。",
+      "url": "https://x.com/i/trending/2126067684282671493",
+      "date": "2026-11-26",
+      "keywords": [
+        "X",
+        "Agent 工作流"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "Reddit：Claude 破坏与 Opus 5.6 传言（二手）",
+      "summary": "据 AINews Reddit 汇总：Claude 破坏帖热度 964，Opus 5.6 提前体验帖热度 2,010（未证实），DeepSeek 限额解除传言 870。",
+      "note": "据 AINews Reddit 汇总：Claude 破坏帖热度 964，Opus 5.6 提前体验帖热度 2,010（未证实），DeepSeek 限额解除传言 870。",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "date": "2026-11-27",
+      "keywords": [
+        "Reddit"
+      ]
+    }
+  ]
+}
