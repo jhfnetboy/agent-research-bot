@@ -27,6 +27,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Google DeepMind Blog | https://deepmind.google/blog/ | 官方博客 | Gemini、AlphaProof 等研究与模型发布 | P0 | HTML 列表页抓取（RSS 当前解析失败） | 200 |
 | arXiv API（cs.AI + agent） | https://export.arxiv.org/api/query?search_query=cat:cs.AI+AND+abs:agent&sortBy=submittedDate&max_results=50 | 论文源 | Agent 相关新论文 | P1 | Atom API | 200 |
+| Anthropic Safeguards Research | https://safeguards.anthropic.com/ | 官方博客 | Anthropic Safeguards 团队的 Agent 安全评测（如 Siren 沙箱逃逸）；2026-11-30 加入，替换 RSS 持续被限流的 Reddit r/ClaudeAI | P1 | HTML 抓取 | 未检测 |
 
 ## RSI
 
@@ -106,5 +107,4 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Hacker News（Algolia API） | https://hn.algolia.com/api/v1/search?query=agent&tags=story | 社区 | 按关键词与分数筛选热门讨论 | P0 | JSON API，按 points 和时间过滤 | 200 |
 | Reddit r/LocalLLaMA | https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day | 社区 | 开源模型、本地推理、Agent 实测 | P1 | RSS（有频率限制，429 时改用 AINews 的 Reddit 汇总） | 200首次/429限流 |
-| Reddit r/ClaudeAI | https://www.reddit.com/r/ClaudeAI/top/.rss?t=day | 社区 | Claude Code 与 Claude 用户反馈 | P2 | RSS（有频率限制） | 200 |
 | X：研究者与评测（@karpathy @swyx @simonw @natolambert @omarsar0 @METR_Evals @ArtificialAnlys） | https://x.com/ArtificialAnlys | X 账号 | 第一手评测、实测与观点 | P1 | X API 用户时间线 + 关键词搜索 | X-API已核验 |

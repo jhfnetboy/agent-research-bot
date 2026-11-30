@@ -443,14 +443,14 @@
       "http_status_2026_11_11": "200首次/429限流"
     },
     {
-      "name": "Reddit r/ClaudeAI",
-      "url": "https://www.reddit.com/r/ClaudeAI/top/.rss?t=day",
-      "type": "社区",
-      "area": "社区",
-      "purpose": "Claude Code 与 Claude 用户反馈",
-      "priority": "P2",
-      "fetch": "RSS（有频率限制）",
-      "http_status_2026_11_11": "200"
+      "name": "Anthropic Safeguards Research",
+      "url": "https://safeguards.anthropic.com/",
+      "type": "官方博客",
+      "area": "前沿实验室研究",
+      "purpose": "Anthropic Safeguards 团队的 Agent 安全评测（如 Siren 沙箱逃逸）；2026-11-30 加入，替换 RSS 持续被限流的 Reddit r/ClaudeAI",
+      "priority": "P1",
+      "fetch": "HTML 抓取",
+      "http_status_2026_11_11": "未检测"
     },
     {
       "name": "X：@OpenAI / @OpenAIDevs",

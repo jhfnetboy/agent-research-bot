@@ -53,7 +53,7 @@ S = [
 # 社区
 ("Hacker News（Algolia API）","https://hn.algolia.com/api/v1/search?query=agent&tags=story","社区","社区","按关键词与分数筛选热门讨论","P0","JSON API，按 points 和时间过滤"),
 ("Reddit r/LocalLLaMA","https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day","社区","社区","开源模型、本地推理、Agent 实测","P1","RSS（有频率限制，429 时改用 AINews 的 Reddit 汇总）"),
-("Reddit r/ClaudeAI","https://www.reddit.com/r/ClaudeAI/top/.rss?t=day","社区","社区","Claude Code 与 Claude 用户反馈","P2","RSS（有频率限制）"),
+("Anthropic Safeguards Research","https://safeguards.anthropic.com/","官方博客","前沿实验室研究","Anthropic Safeguards 团队的 Agent 安全评测（如 Siren 沙箱逃逸）；2026-11-30 加入，替换 RSS 持续被限流的 Reddit r/ClaudeAI","P1","HTML 抓取"),
 ("X：@OpenAI / @OpenAIDevs","https://x.com/OpenAIDevs","X 账号","模型发布","OpenAI 开发者发布","P0","X API 用户时间线"),
 ("X：@AnthropicAI / @claudeai / @ClaudeDevs","https://x.com/ClaudeDevs","X 账号","模型发布","Claude 发布与开发者公告","P0","X API 用户时间线"),
 ("X：@GoogleDeepMind / @GoogleAIStudio","https://x.com/GoogleDeepMind","X 账号","模型发布","Gemini 发布","P0","X API 用户时间线"),

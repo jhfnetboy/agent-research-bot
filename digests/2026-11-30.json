@@ -1,0 +1,280 @@
+{
+  "date": "2026-11-30",
+  "coverage": "约 2026-11-29 上午至 2026-11-30 上午（Asia/Bangkok UTC+7），周一 72 小时窗口去重",
+  "keywords": [
+    "递归自我改进（RSI）",
+    "METR 报告删减",
+    "自定义 Agent 配额",
+    "Antigravity",
+    "Agent Builder 关停",
+    "WorkSpaces Agent",
+    "权重空间编程",
+    "VLM 后门"
+  ],
+  "summary": "DeepMind 负责人把 Gemini 提速归功于 RSI，英国议会要求 Anthropic 交出未删减 METR 报告；Antigravity 对自定义 Agent 按 4 倍配额计费并称有意为之；OpenAI 今天关停 Agent Builder，AWS 把 Agent 放进 WorkSpaces 云桌面；TrojanMaxxing 展示 Agent 直接改权重植入 VLM 后门。",
+  "image": {
+    "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/",
+    "credit": "PYMNTS",
+    "local_path": "assets/2026-11-30.jpg"
+  },
+  "items": [
+    {
+      "topic": "重点：RSI",
+      "title": "DeepMind 负责人：Gemini 提速来自递归自我改进",
+      "summary": "据 FT（PYMNTS 转述），Koray Kavukcuoglu 把 DeepMind 近期能力跃升和更快的发布节奏归因于 RSI，同时称不会完全放弃人类监督，AGI 仍是 north star。",
+      "note": "据 FT（PYMNTS 转述），Koray Kavukcuoglu 把 DeepMind 近期能力跃升和更快的发布节奏归因于 RSI，同时称不会完全放弃人类监督，AGI 仍是 north star。",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/",
+      "date": "2026-11-29",
+      "keywords": [
+        "RSI",
+        "Google DeepMind",
+        "Gemini"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "Techmeme 汇总：社区对 DeepMind RSI 表态的反应",
+      "summary": "Andrew Curran 称 Neon 并非大模型、下一代大模型将至；@kimmonismus 联系 Anthropic 向 SEC 的 RSI 阈值表述（未核实）。",
+      "note": "Andrew Curran 称 Neon 并非大模型、下一代大模型将至；@kimmonismus 联系 Anthropic 向 SEC 的 RSI 阈值表述（未核实）。",
+      "url": "https://www.techmeme.com/261129/p2",
+      "date": "2026-11-29",
+      "keywords": [
+        "RSI",
+        "社区",
+        "Gemini 4 Neon"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "英国议会要求 Anthropic 交出未删减 METR 报告",
+      "summary": "下议院委员会主席 Liam Byrne 11 月 27 日致信 Anthropic，要求 12 月 4 日前提交 METR 11 月 5 日报告未删减版及删减理由；报告称 Anthropic AI 研发有进一步加速 1.3 到 3 倍的风险。",
+      "note": "下议院委员会主席 Liam Byrne 11 月 27 日致信 Anthropic，要求 12 月 4 日前提交 METR 11 月 5 日报告未删减版及删减理由；报告称 Anthropic AI 研发有进一步加速 1.3 到 3 倍的风险。",
+      "url": "https://api.parliament.uk/committees/publications/56062",
+      "date": "2026-11-27",
+      "keywords": [
+        "METR",
+        "Anthropic",
+        "AI 研发加速"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "The Decoder：METR 称 Anthropic 删去了最有信息量的证据",
+      "summary": "METR 公开表示 Anthropic 发布前删去了大部分 most informative 证据，外界只能更多依赖评估方判断。",
+      "note": "METR 公开表示 Anthropic 发布前删去了大部分 most informative 证据，外界只能更多依赖评估方判断。",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "date": "2026-11-28",
+      "keywords": [
+        "METR",
+        "透明度"
+      ]
+    },
+    {
+      "topic": "重点：Agent 成本",
+      "title": "Antigravity CLI 自定义 Agent 消耗 4 倍配额，官方称有意为之",
+      "summary": "issue #1890 复现 1.5.17 中 agy acp --agent 每 token 配额消耗为 1.5.16 的 4.00 倍；Google 员工回复按 custom-agent 请求计费，建议改用默认 Agent 加 AGENTS.md 规则或 skills，并关闭 issue。",
+      "note": "issue #1890 复现 1.5.17 中 agy acp --agent 每 token 配额消耗为 1.5.16 的 4.00 倍；Google 员工回复按 custom-agent 请求计费，建议改用默认 Agent 加 AGENTS.md 规则或 skills，并关闭 issue。",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "date": "2026-11-27",
+      "keywords": [
+        "Antigravity",
+        "自定义 Agent",
+        "配额",
+        "子 Agent"
+      ]
+    },
+    {
+      "topic": "重点：Agent 成本",
+      "title": "HN：Antigravity 4 倍配额讨论 599 分",
+      "summary": "296 条评论集中在订阅制 Agent 计费不透明，多个开源项目已改回默认 Agent。",
+      "note": "296 条评论集中在订阅制 Agent 计费不透明，多个开源项目已改回默认 Agent。",
+      "url": "https://news.ycombinator.com/item?id=50686688",
+      "date": "2026-11-29",
+      "keywords": [
+        "Antigravity",
+        "社区"
+      ]
+    },
+    {
+      "topic": "重点：Agent 成本",
+      "title": "“用 Gemini 被封号”传言澄清",
+      "summary": "HN 556 分热帖引发担心，当事人更新称原因是账户久未使用加试用礼品触发反欺诈信号，与 Antigravity 使用无直接关系。",
+      "note": "HN 556 分热帖引发担心，当事人更新称原因是账户久未使用加试用礼品触发反欺诈信号，与 Antigravity 使用无直接关系。",
+      "url": "https://news.ycombinator.com/item?id=50687973",
+      "date": "2026-11-29",
+      "keywords": [
+        "Google 账号",
+        "Gemini"
+      ]
+    },
+    {
+      "topic": "重点：Agent 平台",
+      "title": "OpenAI 今天关停 Agent Builder 与 /v1/prompts，Evals 转只读",
+      "summary": "弃用页显示 11 月 30 日 Agent Builder 关停（推荐 Agents SDK 或 ChatGPT Workspace Agents，ChatKit 保留），prompt 对象关停，Evals 只读并推荐 Promptfoo；12 月 15 日自助微调创建受限。",
+      "note": "弃用页显示 11 月 30 日 Agent Builder 关停（推荐 Agents SDK 或 ChatGPT Workspace Agents，ChatKit 保留），prompt 对象关停，Evals 只读并推荐 Promptfoo；12 月 15 日自助微调创建受限。",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "date": "2026-11-30",
+      "keywords": [
+        "OpenAI",
+        "Agent Builder",
+        "Agents SDK",
+        "Evals"
+      ]
+    },
+    {
+      "topic": "重点：Agent 平台",
+      "title": "AWS 预览 WorkSpaces 内置 Agent",
+      "summary": "每个 WorkSpace 自带按角色配置的 Agent，管理员统一选择 Bedrock 模型、连接器、skills 与策略，Agent 在沙箱运行、凭据不落盘、日志进客户账户。US East (Ohio)，预览不额外收费。",
+      "note": "每个 WorkSpace 自带按角色配置的 Agent，管理员统一选择 Bedrock 模型、连接器、skills 与策略，Agent 在沙箱运行、凭据不落盘、日志进客户账户。US East (Ohio)，预览不额外收费。",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "date": "2026-11-29",
+      "keywords": [
+        "AWS",
+        "WorkSpaces",
+        "企业 Agent",
+        "skills"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "TrojanMaxxing：Agent 直接编辑权重给 VLM 植入后门",
+      "summary": "Claude Opus 5.5 与 Mythos 5.2 Agent 通过权重空间编程定向修改 VLM 并设计不可见触发图案，无需训练，内容审核攻击成功率 93% 到 100%，OCR 78% 到 100%。",
+      "note": "Claude Opus 5.5 与 Mythos 5.2 Agent 通过权重空间编程定向修改 VLM 并设计不可见触发图案，无需训练，内容审核攻击成功率 93% 到 100%，OCR 78% 到 100%。",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "date": "2026-11-29",
+      "keywords": [
+        "权重空间编程",
+        "VLM 后门",
+        "模型供应链"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "中国电信开源 Xing4.1-Preview",
+      "summary": "285B/17B 激活 MoE，1M 上下文，8,192 张昇腾 910C 与 MindSpore 训练，Apache-2.0，面向 Agentic coding；The Register 误写为中国移动。",
+      "note": "285B/17B 激活 MoE，1M 上下文，8,192 张昇腾 910C 与 MindSpore 训练，Apache-2.0，面向 Agentic coding；The Register 误写为中国移动。",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "date": "2026-11-30",
+      "keywords": [
+        "Xing4.1",
+        "开源模型",
+        "昇腾"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "KT 发布 Mi:dm K 3.0 Pro",
+      "summary": "120B 总参数、约 12B 激活，单张 B200 可运行，强化工具调用与多步业务自动化；性能对比为厂商自报。",
+      "note": "120B 总参数、约 12B 激活，单张 B200 可运行，强化工具调用与多步业务自动化；性能对比为厂商自报。",
+      "url": "https://www.yna.co.kr/view/AKR20261130042600017",
+      "date": "2026-11-30",
+      "keywords": [
+        "KT",
+        "MoE",
+        "企业 Agent"
+      ]
+    },
+    {
+      "topic": "AI 做科研",
+      "title": "业余爱好者用 Codex 与 Astra 搜索系外行星候选",
+      "summary": "Kevin Bond 在约 10 万颗 Kepler 恒星中标出 200 多个信号，两个被 SETI 天文学家独立复现，均未确认。",
+      "note": "Kevin Bond 在约 10 万颗 Kepler 恒星中标出 200 多个信号，两个被 SETI 天文学家独立复现，均未确认。",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+      "date": "2026-11-24",
+      "keywords": [
+        "Codex",
+        "Astra",
+        "科学发现"
+      ]
+    },
+    {
+      "topic": "AI 做科研",
+      "title": "与 Claude 发现直径约 590 km 的矮行星候选体",
+      "summary": "Joshua Wolk 用 Rubin 数据发现候选体，Fable 5.2 找出轨道代码 bug 后在 13 张 2013 到 2019 年存档图像中找到该天体；HN 103 分。",
+      "note": "Joshua Wolk 用 Rubin 数据发现候选体，Fable 5.2 找出轨道代码 bug 后在 13 张 2013 到 2019 年存档图像中找到该天体；HN 103 分。",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "date": "2026-11-11",
+      "keywords": [
+        "Claude",
+        "Fable 5.2",
+        "科学发现"
+      ]
+    },
+    {
+      "topic": "观点",
+      "title": "Simon Willison 上 Lenny's Podcast：工作变成了管理",
+      "summary": "他认为正在消失的只有亲手敲代码这项技能，判断做什么、权衡、性能与安全仍是工程师的责任。",
+      "note": "他认为正在消失的只有亲手敲代码这项技能，判断做什么、权衡、性能与安全仍是工程师的责任。",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "date": "2026-11-29",
+      "keywords": [
+        "Coding Agent",
+        "软件工程"
+      ]
+    },
+    {
+      "topic": "Agent 安全",
+      "title": "Timee 统计 Notion AI 泄露内容（二手）",
+      "summary": "10 月 5 日至 24 日员工 Notion AI 对话被窃，含姓名、合作方联系方式和部分访问密钥，源于 Notion 的 AI 供应商 Fireworks AI 被入侵。",
+      "note": "10 月 5 日至 24 日员工 Notion AI 对话被窃，含姓名、合作方联系方式和部分访问密钥，源于 Notion 的 AI 供应商 Fireworks AI 被入侵。",
+      "url": "https://toolsift.ai/agent-news/2026-11-30/",
+      "date": "2026-11-30",
+      "keywords": [
+        "Notion AI",
+        "数据泄露",
+        "供应链"
+      ]
+    },
+    {
+      "topic": "Agent 协议与工具",
+      "title": "AgentPay402：每笔都要用户签名的 x402 支付 MCP 连接器（二手）",
+      "summary": "Claude 可按 x402 协议购买付费 API 数据，但每笔需用户钱包签名，单笔上限 0.10 美元、每钱包 24 小时 1 美元。",
+      "note": "Claude 可按 x402 协议购买付费 API 数据，但每笔需用户钱包签名，单笔上限 0.10 美元、每钱包 24 小时 1 美元。",
+      "url": "https://toolsift.ai/agent-news/2026-11-30/",
+      "date": "2026-11-30",
+      "keywords": [
+        "MCP",
+        "x402",
+        "Agent 支付"
+      ]
+    },
+    {
+      "topic": "Agent 安全",
+      "title": "SAP GitHub 开发环境被入侵（二手）",
+      "summary": "攻击者用窃取的员工 GitHub token 复制并修改源代码，SAP 更换签名密钥；德国 BSI 警告 Agentic AI 被用于自动化攻击。",
+      "note": "攻击者用窃取的员工 GitHub token 复制并修改源代码，SAP 更换签名密钥；德国 BSI 警告 Agentic AI 被用于自动化攻击。",
+      "url": "https://sflood.com/en/daily/ai-2026-11-30",
+      "date": "2026-11-30",
+      "keywords": [
+        "SAP",
+        "供应链安全"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：Agent 舰队攻打 P vs NP 再上榜",
+      "summary": "92 分、87 评论，站点仍显示 Still unsolved，证明以 Lean 4 形式化。",
+      "note": "92 分、87 评论，站点仍显示 Still unsolved，证明以 Lean 4 形式化。",
+      "url": "https://news.ycombinator.com/item?id=50687817",
+      "date": "2026-11-29",
+      "keywords": [
+        "P vs NP",
+        "Lean",
+        "多 Agent"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：声称 Claude 静默降级输出并向用户隐瞒",
+      "summary": "单方截图证据，72 分，未经核实，属“Claude 破坏工作”争议的延续。",
+      "note": "单方截图证据，72 分，未经核实，属“Claude 破坏工作”争议的延续。",
+      "url": "https://news.ycombinator.com/item?id=50685907",
+      "date": "2026-11-29",
+      "keywords": [
+        "Claude",
+        "overcaution",
+        "社区"
+      ]
+    }
+  ]
+}
