@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-02",
+  "coverage": "约 2026-12-01 上午至 2026-12-02 上午（Asia/Bangkok UTC+7），24 小时窗口，与 11-29 到 12-01 去重",
+  "keywords": [
+    "Amazon Ergo",
+    "开放权重",
+    "re:Invent",
+    "AWS Greenlight",
+    "IAM for agents",
+    "Claude Managed Agents",
+    "Codex Cloud",
+    "DR Tulu 2"
+  ],
+  "summary": "AWS re:Invent：Amazon 发布开放权重模型 Ergo（1.1T/55B 激活）；Greenlight 用 automated reasoning 在 Agent 外强制执行规则；Claude 与 OpenAI 托管 Agent 同日上 Bedrock，Codex Cloud 获浏览器与桌面；Ai2 的 DR Tulu 2 在模拟搜索环境中纯 RL 训练。",
+  "image": {
+    "source_url": "https://www.aboutamazon.com/amazon-ergo",
+    "credit": "aboutamazon.com",
+    "local_path": "assets/2026-12-02.jpg"
+  },
+  "items": [
+    {
+      "topic": "重点：开放权重模型",
+      "title": "Amazon Ergo：1.1T/55B 激活的开放权重 Agent 模型",
+      "summary": "DeepSWE 74.2% 次于 Kimi K3.1 Pro，官方称七项编码基准均为美国开放权重第一；Bedrock 上 $1/$3 每百万 token、400+ tok/s。",
+      "note": "DeepSWE 74.2% 次于 Kimi K3.1 Pro，官方称七项编码基准均为美国开放权重第一；Bedrock 上 $1/$3 每百万 token、400+ tok/s。",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "date": "2026-12-01",
+      "keywords": [
+        "Amazon Ergo",
+        "开放权重",
+        "编码 Agent"
+      ]
+    },
+    {
+      "topic": "重点：开放权重模型",
+      "title": "AWS：Ergo 比 Kimi K3.1 Pro 快 50%、比 Opus 5.5 便宜 90%（内部任务集）",
+      "summary": "Amazon 留出的真实业务任务上 AI SWE 65.4，领先开放权重但落后 Opus 5.5 与 GPT-6 Astra；Turbo 模式 2,200 tok/s 限量预览。",
+      "note": "Amazon 留出的真实业务任务上 AI SWE 65.4，领先开放权重但落后 Opus 5.5 与 GPT-6 Astra；Turbo 模式 2,200 tok/s 限量预览。",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "date": "2026-12-01",
+      "keywords": [
+        "Amazon Ergo",
+        "Trainium3",
+        "每任务成本"
+      ]
+    },
+    {
+      "topic": "重点：开放权重模型",
+      "title": "AINews：Ergo AA 指数 38，但每任务约 139K output token（二手）",
+      "summary": "美国开放权重最高，次于 Kimi K3.1 Pro；许可允许商用与再分发，年营收超 2,000 万美元的 MaaS 需另签协议。",
+      "note": "美国开放权重最高，次于 Kimi K3.1 Pro；许可允许商用与再分发，年营收超 2,000 万美元的 MaaS 需另签协议。",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-01",
+      "keywords": [
+        "Amazon Ergo",
+        "Artificial Analysis",
+        "许可证"
+      ]
+    },
+    {
+      "topic": "重点：Agent 治理",
+      "title": "AWS Greenlight 预览：automated reasoning 在 Agent 之外强制执行规则",
+      "summary": "从流程与轨迹起草规则，形式化查缺口和冲突，每个动作执行前确定性检查；提供 Kiro、Claude Code、Codex 插件，部署到 AgentCore Gateway 与 Strands Box。",
+      "note": "从流程与轨迹起草规则，形式化查缺口和冲突，每个动作执行前确定性检查；提供 Kiro、Claude Code、Codex 插件，部署到 AgentCore Gateway 与 Strands Box。",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+      "date": "2026-12-01",
+      "keywords": [
+        "AWS Greenlight",
+        "automated reasoning",
+        "Agent 安全"
+      ]
+    },
+    {
+      "topic": "重点：Agent 治理",
+      "title": "IAM for agents、Bedrock Gateway、smart routing、CloudWatch Agent 评测",
+      "summary": "每个 Agent 独立身份；按用户与组分配预算并按 Agent 和 session 看成本；发布前评测给 pass/fail；AWS Assurance 收集合规证据。",
+      "note": "每个 Agent 独立身份；按用户与组分配预算并按 Agent 和 session 看成本；发布前评测给 pass/fail；AWS Assurance 收集合规证据。",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "date": "2026-12-01",
+      "keywords": [
+        "IAM for agents",
+        "AgentCore",
+        "Agent 评测"
+      ]
+    },
+    {
+      "topic": "重点：Agent 治理",
+      "title": "Shadow agents 发现：AWS Continuum for agents、Akamai、Mint Security（二手）",
+      "summary": "AWS 跨三朵云发现未登记 Agent；Akamai 发布 Agent Security；Mint Security 获 3,500 万美元出隐身。",
+      "note": "AWS 跨三朵云发现未登记 Agent；Akamai 发布 Agent Security；Mint Security 获 3,500 万美元出隐身。",
+      "url": "https://toolsift.ai/agent-news/2026-12-02/",
+      "date": "2026-12-02",
+      "keywords": [
+        "Agent 安全",
+        "shadow agents"
+      ]
+    },
+    {
+      "topic": "重点：托管 Agent",
+      "title": "Claude Managed Agents for Amazon Bedrock 预览",
+      "summary": "AWS 运营、Anthropic 构建，工具与代码跑在客户 AWS 账户，IAM 控制、CloudTrail 审计，14 个区域，不额外收费，支持 Skills 与 MCP。",
+      "note": "AWS 运营、Anthropic 构建，工具与代码跑在客户 AWS 账户，IAM 控制、CloudTrail 审计，14 个区域，不额外收费，支持 Skills 与 MCP。",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "date": "2026-12-01",
+      "keywords": [
+        "Claude Managed Agents",
+        "Bedrock",
+        "Anthropic"
+      ]
+    },
+    {
+      "topic": "重点：托管 Agent",
+      "title": "OpenAI 与 AWS 扩展合作：Bedrock Managed Agents for OpenAI 预览",
+      "summary": "Daybreak 安全模型上 Bedrock，2,500 万美元 AWS 额度，联合派驻 FDE；OpenAI 称其在 Bedrock 上增长最快。",
+      "note": "Daybreak 安全模型上 Bedrock，2,500 万美元 AWS 额度，联合派驻 FDE；OpenAI 称其在 Bedrock 上增长最快。",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-01",
+      "keywords": [
+        "OpenAI",
+        "Bedrock",
+        "FDE"
+      ]
+    },
+    {
+      "topic": "重点：托管 Agent",
+      "title": "Codex Cloud 获得浏览器与桌面控制",
+      "summary": "云端 VM 中构建、测试与复现 bug，可实时观看、预览链接或 SSH；可开无仓库标准环境。",
+      "note": "云端 VM 中构建、测试与复现 bug，可实时观看、预览链接或 SSH；可开无仓库标准环境。",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "date": "2026-12-01",
+      "keywords": [
+        "Codex",
+        "computer use",
+        "编码 Agent"
+      ]
+    },
+    {
+      "topic": "重点：后训练",
+      "title": "DR Tulu 2：模拟搜索环境中直接 RL 的 4B 深度研究 Agent",
+      "summary": "不蒸馏，10 个基准中 9 个为开放 DR Agent 最佳；搜索费用 4,548 美元降至 17.52 美元，模拟训练在实时网络得分 38.2 高于实网训练 35.4。",
+      "note": "不蒸馏，10 个基准中 9 个为开放 DR Agent 最佳；搜索费用 4,548 美元降至 17.52 美元，模拟训练在实时网络得分 38.2 高于实网训练 35.4。",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "date": "2026-12-01",
+      "keywords": [
+        "DR Tulu 2",
+        "RL",
+        "深度研究",
+        "RAG"
+      ]
+    },
+    {
+      "topic": "AI 做数学",
+      "title": "Gemini 4 Carbon harness 帮助证明三维 Hadwiger 覆盖猜想",
+      "summary": "任意三维凸体可被 8 个缩小副本覆盖，附 Lean 4 形式化；预印本，尚未同行评审。",
+      "note": "任意三维凸体可被 8 个缩小副本覆盖，附 Lean 4 形式化；预印本，尚未同行评审。",
+      "url": "https://arxiv.org/abs/2611.32334v1",
+      "date": "2026-11-24",
+      "keywords": [
+        "Gemini 4",
+        "Lean 4",
+        "数学"
+      ]
+    },
+    {
+      "topic": "Agent 框架",
+      "title": "IBM CUGA：只改 harness，multihop 从 19% 升到 52.8%",
+      "summary": "同一 GPT-OSS-120B 在 VAKRA 上四项能力全面超过 LangGraph ReAct 参考 Agent，改进以配置项开源。",
+      "note": "同一 GPT-OSS-120B 在 VAKRA 上四项能力全面超过 LangGraph ReAct 参考 Agent，改进以配置项开源。",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "date": "2026-12-01",
+      "keywords": [
+        "harness",
+        "CUGA",
+        "VAKRA"
+      ]
+    },
+    {
+      "topic": "成本",
+      "title": "Claude 5 分钟 prompt cache 占编码 Agent 账单 23.1%",
+      "summary": "Requesty 统计：5 到 30 分钟停顿让 Claude 损失 15.2% 账单，GPT 仅 0.8%，源于默认 TTL 差异。",
+      "note": "Requesty 统计：5 到 30 分钟停顿让 Claude 损失 15.2% 账单，GPT 仅 0.8%，源于默认 TTL 差异。",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "date": "2026-12-01",
+      "keywords": [
+        "prompt cache",
+        "成本"
+      ]
+    },
+    {
+      "topic": "Agent 工具",
+      "title": "Google Antigravity 条款修订（二手）",
+      "summary": "允许从其他 harness 调用 AGY，违规只影响 AGY 访问并可申诉。",
+      "note": "允许从其他 harness 调用 AGY，违规只影响 AGY 访问并可申诉。",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-01",
+      "keywords": [
+        "Antigravity",
+        "Google"
+      ]
+    },
+    {
+      "topic": "模型与平台",
+      "title": "Step 5、Nemotron 4、CellGemma（二手）",
+      "summary": "StepFun Step 5 AA 指数 40；Nemotron 4 Super 预计 2027 年初；CellGemma 以 Apache 2.0 开源。",
+      "note": "StepFun Step 5 AA 指数 40；Nemotron 4 Super 预计 2027 年初；CellGemma 以 Apache 2.0 开源。",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-01",
+      "keywords": [
+        "模型发布"
+      ]
+    },
+    {
+      "topic": "研究",
+      "title": "Introspective oversight、Agent 团队规模、agent-eval-loop（二手）",
+      "summary": "共享权重 observer 检测欺骗；十个十 Agent 小组胜过 100 个独立 Agent；57% 通过测试的修复不可直接合并。",
+      "note": "共享权重 observer 检测欺骗；十个十 Agent 小组胜过 100 个独立 Agent；57% 通过测试的修复不可直接合并。",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-01",
+      "keywords": [
+        "对齐",
+        "多 Agent",
+        "评测"
+      ]
+    },
+    {
+      "topic": "Agent 工具",
+      "title": "Nvidia verified agent skills（二手）",
+      "summary": "教 Agent 使用 CUDA-X 等库，Nvidia 自称准确率提升 60%，并扩展 OpenShell。",
+      "note": "教 Agent 使用 CUDA-X 等库，Nvidia 自称准确率提升 60%，并扩展 OpenShell。",
+      "url": "https://toolsift.ai/agent-news/2026-12-02/",
+      "date": "2026-12-02",
+      "keywords": [
+        "skills",
+        "Nvidia"
+      ]
+    },
+    {
+      "topic": "小版本",
+      "title": "Claude Code v2.1.334",
+      "summary": "/model 搜索框、上层目录 REVIEW.md、cache write 5m/1h 计价键。",
+      "note": "/model 搜索框、上层目录 REVIEW.md、cache write 5m/1h 计价键。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "date": "2026-12-02",
+      "keywords": [
+        "Claude Code"
+      ]
+    },
+    {
+      "topic": "小版本",
+      "title": "OpenAI Agents SDK v0.26.2",
+      "summary": "修复修改工具审批默认值后可能重跑被拒调用的风险。",
+      "note": "修复修改工具审批默认值后可能重跑被拒调用的风险。",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+      "date": "2026-12-02",
+      "keywords": [
+        "Agents SDK"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：prompt cache 成本、Squashfs AI 清理补丁、draftmux",
+      "summary": "332 分、216 分、199 分；Ergo 未进入 HN 热门。",
+      "note": "332 分、216 分、199 分；Ergo 未进入 HN 热门。",
+      "url": "https://news.ycombinator.com/item?id=50717029",
+      "date": "2026-12-01",
+      "keywords": [
+        "HN",
+        "社区"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "X：本期高互动帖（二手）",
+      "summary": "据 AINews，格密码论文帖约 5.78 万，Bezos 宣布 Ergo 约 2.46 万；限速承诺引发 Nanda 支持与 Raschka、Hooker 批评。",
+      "note": "据 AINews，格密码论文帖约 5.78 万，Bezos 宣布 Ergo 约 2.46 万；限速承诺引发 Nanda 支持与 Raschka、Hooker 批评。",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-01",
+      "keywords": [
+        "X",
+        "社区"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "Reddit：Ergo、Qwen4 线索、Looped Qwen3.8-27B（二手）",
+      "summary": "r/LocalLlama 热度分别为 399、1,380、817。",
+      "note": "r/LocalLlama 热度分别为 399、1,380、817。",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-01",
+      "keywords": [
+        "Reddit",
+        "社区"
+      ]
+    }
+  ]
+}
