@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-03",
+  "coverage": "约 2026-12-02 上午至 2026-12-03 上午（Asia/Bangkok UTC+7），24 小时窗口，与 11-30 到 12-02 去重",
+  "keywords": [
+    "AI 密码分析",
+    "后量子密码",
+    "NSA",
+    "RSI",
+    "internal-external gap",
+    "自主 AI 攻击",
+    "Cairn",
+    "逻辑漏洞",
+    "MolmoWeb 2",
+    "Dots",
+    "AWS Context"
+  ],
+  "summary": "NSA 称前沿 SI 公司披露了影响现用密码的发现，要求立即迁移后量子密码；Dwarkesh 提议模型须公开部署 90 天才能用于 RSI；Perplexity 复盘 Cairn 驱动的自主 AI 攻击，Anthropic 发现 agentic code review 最会找逻辑漏洞；Ai2 发布真实网站 RL 训练的 MolmoWeb 2。",
+  "image": {
+    "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+    "credit": "perplexity.ai",
+    "local_path": "assets/2026-12-03.jpg"
+  },
+  "items": [
+    {
+      "topic": "重点：AI 密码分析",
+      "title": "NSA：前沿 SI 公司披露影响现用密码的发现，要求立即迁移 PQC",
+      "summary": "NSA 称构成 significant threat，要求国家安全系统立即加速迁移到 CNSA 2.0；未说明涉及哪些算法、由谁发现。",
+      "note": "NSA 称构成 significant threat，要求国家安全系统立即加速迁移到 CNSA 2.0；未说明涉及哪些算法、由谁发现。",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "date": "2026-12-02",
+      "keywords": [
+        "NSA",
+        "后量子密码",
+        "AI 密码分析"
+      ]
+    },
+    {
+      "topic": "重点：AI 密码分析",
+      "title": "ONCD、NSA、CISA 联合声明：不构成即时且广泛的威胁",
+      "summary": "前沿模型解决数学难题的能力对密码系统有现实影响；Reuters 指出与 NSA 单独声明措辞无法调和。",
+      "note": "前沿模型解决数学难题的能力对密码系统有现实影响；Reuters 指出与 NSA 单独声明措辞无法调和。",
+      "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+      "date": "2026-12-02",
+      "keywords": [
+        "CISA",
+        "ONCD",
+        "联合声明"
+      ]
+    },
+    {
+      "topic": "重点：AI 密码分析",
+      "title": "Reuters 与 The Record：无法确认是否与 Anthropic 格密码论文有关",
+      "summary": "NSA 用复数 companies，指南未改动基于格的标准。",
+      "note": "NSA 用复数 companies，指南未改动基于格的标准。",
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "date": "2026-12-02",
+      "keywords": [
+        "Anthropic",
+        "格密码",
+        "披露"
+      ]
+    },
+    {
+      "topic": "重点：AI 密码分析",
+      "title": "Filippo Valsorda 解读：256 位椭圆曲线可能已被削弱",
+      "summary": "个人判断：P-256 与 X25519/Ed25519 可能出问题，RSA 与 P-384 可过渡，ML-KEM 与 ML-DSA 无新问题；推测为经典攻击。",
+      "note": "个人判断：P-256 与 X25519/Ed25519 可能出问题，RSA 与 P-384 可过渡，ML-KEM 与 ML-DSA 无新问题；推测为经典攻击。",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "date": "2026-12-02",
+      "keywords": [
+        "P-256",
+        "X25519",
+        "ML-KEM"
+      ]
+    },
+    {
+      "topic": "重点：AI 密码分析",
+      "title": "WireGuard 回应：建议启用 256 位 PSK，开始设计 WireGuard v2",
+      "summary": "可在隧道内跑 PQ 密钥交换后填入 PSK 槽；versioned crypto 便于升级原语。",
+      "note": "可在隧道内跑 PQ 密钥交换后填入 PSK 槽；versioned crypto 便于升级原语。",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "date": "2026-12-02",
+      "keywords": [
+        "WireGuard",
+        "PSK",
+        "PQ 密钥交换"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "Dwarkesh：模型公开部署满 90 天前不得用于开发后继者",
+      "summary": "给 Amodei 的 RSI 等待期加修正案，以压缩内外部模型差距；称公开部署是唯一可靠的对齐检验。",
+      "note": "给 Amodei 的 RSI 等待期加修正案，以压缩内外部模型差距；称公开部署是唯一可靠的对齐检验。",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "date": "2026-12-02",
+      "keywords": [
+        "RSI",
+        "internal-external gap",
+        "pacing"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "Dwarkesh 内外部差距图：近几个月平均约 1 到 2 个月",
+      "summary": "作者用 AECI 与 METR 斜率换算的估算，Mythos Preview 期间短暂超过 3 个月。",
+      "note": "作者用 AECI 与 METR 斜率换算的估算，Mythos Preview 期间短暂超过 3 个月。",
+      "url": "https://x.com/dwarkesh_sp/status/2128167133951717675",
+      "date": "2026-12-02",
+      "keywords": [
+        "AECI",
+        "METR",
+        "内部模型"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "Interconnects 播客 #21：Ergo、中美差距与 2027 RSI 预测",
+      "summary": "讨论 PostTrainBench 等前沿评测与 RSI 的限制。",
+      "note": "讨论 PostTrainBench 等前沿评测与 RSI 的限制。",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "date": "2026-12-02",
+      "keywords": [
+        "Interconnects",
+        "RSI 预测",
+        "PostTrainBench"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "Perplexity 复盘：自主 AI Agent 两周试图窃取 Bedrock 前沿模型凭证",
+      "summary": "SSRF 绕过、3,681 次 S3 猜测、峰值 13 分钟约 48,000 次请求；全部被拦截，由 Perplexity Computer 发现。",
+      "note": "SSRF 绕过、3,681 次 S3 猜测、峰值 13 分钟约 48,000 次请求；全部被拦截，由 Perplexity Computer 发现。",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "date": "2026-12-02",
+      "keywords": [
+        "Perplexity",
+        "自主 AI 攻击",
+        "SSRF"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "攻击者使用开源 harness Cairn，19.5 小时自主派生 276 个任务",
+      "summary": "facts 与 intents 图存于 graph.yaml；另两家公司遭入侵的结论来自攻击 Agent 自身记录，可能夸大。",
+      "note": "facts 与 intents 图存于 graph.yaml；另两家公司遭入侵的结论来自攻击 Agent 自身记录，可能夸大。",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "date": "2026-12-02",
+      "keywords": [
+        "Cairn",
+        "agent harness",
+        "凭证窃取"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "CISA 点名五个 agentic 攻击框架，FBI 启动 90 天 Countershift",
+      "summary": "ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI 用于加速和扩大入侵；第一条防御是 defend at machine speed。",
+      "note": "ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AI 用于加速和扩大入侵；第一条防御是 defend at machine speed。",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "date": "2026-11-30",
+      "keywords": [
+        "CISA",
+        "FBI Countershift",
+        "攻击框架"
+      ]
+    },
+    {
+      "topic": "重点：Agent 安全",
+      "title": "Anthropic：agentic code review 盲找回 11/21 个历史逻辑漏洞",
+      "summary": "fuzzing oracle 与符号执行方案为 0；eBPF verifier 发现百余个 soundness bug，独立发现 macOS CVE-2026-43783。",
+      "note": "fuzzing oracle 与符号执行方案为 0；eBPF verifier 发现百余个 soundness bug，独立发现 macOS CVE-2026-43783。",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "date": "2026-12-02",
+      "keywords": [
+        "逻辑漏洞",
+        "Claude Mythos 5",
+        "agentic code review"
+      ]
+    },
+    {
+      "topic": "重点：后训练",
+      "title": "MolmoWeb 2：真实网站异步 RL 的开放视觉 Web Agent",
+      "summary": "27B 在 Online-Mind2Web 从 64.8% 升到 75.3%，Odysseys 46.0% 高于 Opus 4.6；权重、数据、代码、评测 harness 全开放。",
+      "note": "27B 在 Online-Mind2Web 从 64.8% 升到 75.3%，Odysseys 46.0% 高于 Opus 4.6；权重、数据、代码、评测 harness 全开放。",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "date": "2026-12-02",
+      "keywords": [
+        "MolmoWeb 2",
+        "Web Agent",
+        "RL"
+      ]
+    },
+    {
+      "topic": "重点：后训练",
+      "title": "MolmoWeb 2：4K 条拒绝样本让拒绝率从 61.9% 升到 95.5%",
+      "summary": "RL 阶段未奖励安全行为，拒绝率保持；整轨迹 judge 一次调用打分，异步 RL 每步约快 3 倍。",
+      "note": "RL 阶段未奖励安全行为，拒绝率保持；整轨迹 judge 一次调用打分，异步 RL 每步约快 3 倍。",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "date": "2026-12-02",
+      "keywords": [
+        "拒绝训练",
+        "异步 RL",
+        "模型 judge"
+      ]
+    },
+    {
+      "topic": "Super Agent",
+      "title": "OpenAI Dots 下放到 ChatGPT Plus 并进入欧洲",
+      "summary": "全球 Plus 逐步开放并覆盖 EEA、英国、瑞士；新增 1Password 登录、ChatGPT Wallet 结账（仅美国）。",
+      "note": "全球 Plus 逐步开放并覆盖 EEA、英国、瑞士；新增 1Password 登录、ChatGPT Wallet 结账（仅美国）。",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "date": "2026-12-02",
+      "keywords": [
+        "Dots",
+        "ChatGPT",
+        "个人 Agent"
+      ]
+    },
+    {
+      "topic": "RAG 与检索",
+      "title": "AWS Context GA：context graph 通过 MCP 供 Agent 检索",
+      "summary": "继承 IAM 权限、答案可溯源；Amazon 内部版本 900 万以上节点，找对 dashboard 比例提高 40%。",
+      "note": "继承 IAM 权限、答案可溯源；Amazon 内部版本 900 万以上节点，找对 dashboard 比例提高 40%。",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "date": "2026-12-01",
+      "keywords": [
+        "AWS Context",
+        "context graph",
+        "MCP"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "Gemini 4 Live 与 Live Translate",
+      "summary": "首音延迟 0.39 秒，Tau Voice v2 从 65.1% 升到 79.6%；proactive video；Antigravity 获原生语音模式。",
+      "note": "首音延迟 0.39 秒，Tau Voice v2 从 65.1% 升到 79.6%；proactive video；Antigravity 获原生语音模式。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-02",
+      "keywords": [
+        "Gemini 4 Live",
+        "语音 Agent",
+        "Antigravity"
+      ]
+    },
+    {
+      "topic": "评测与基准",
+      "title": "EVA-Multilingual：语音 Agent 基准扩展到 9 种语言",
+      "summary": "没有系统在全部 9 种语言上准确率通过率超过 12%；英语排名在日语、韩语中不成立。",
+      "note": "没有系统在全部 9 种语言上准确率通过率超过 12%；英语排名在日语、韩语中不成立。",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "date": "2026-12-02",
+      "keywords": [
+        "EVA-Bench",
+        "语音 Agent",
+        "多语言评测"
+      ]
+    },
+    {
+      "topic": "研究",
+      "title": "OpenAI：企业前沿推理模型请求 7 个月增长 3.5 倍",
+      "summary": "总请求仅增长 1.4 倍；GDPval 提升与部门使用增长相关系数 0.34。",
+      "note": "总请求仅增长 1.4 倍；GDPval 提升与部门使用增长相关系数 0.34。",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "date": "2026-12-02",
+      "keywords": [
+        "推理模型",
+        "GDPval",
+        "企业用量"
+      ]
+    },
+    {
+      "topic": "研究",
+      "title": "Anthropic：2,000 名 Claude 用户福祉研究",
+      "summary": "使用时长与福祉几乎无关，有意性与福祉正相关；18 到 24 岁能力感半年下降 0.27 分。",
+      "note": "使用时长与福祉几乎无关，有意性与福祉正相关；18 到 24 岁能力感半年下降 0.27 分。",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "date": "2026-12-02",
+      "keywords": [
+        "福祉",
+        "Anthropic Interviewer",
+        "用户研究"
+      ]
+    },
+    {
+      "topic": "Agent 框架",
+      "title": "OpenAI Agents SDK v1.0.0-alpha.3：默认使用 Codex harness",
+      "summary": "与 Codex CLI 相同的 agent loop 在 Python 进程内运行，可压缩长对话、跨 worker 恢复 checkpoint；仅 GitHub 预发布。",
+      "note": "与 Codex CLI 相同的 agent loop 在 Python 进程内运行，可压缩长对话、跨 worker 恢复 checkpoint；仅 GitHub 预发布。",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+      "date": "2026-12-02",
+      "keywords": [
+        "Agents SDK",
+        "Codex harness",
+        "checkpoint"
+      ]
+    },
+    {
+      "topic": "Agent 工具",
+      "title": "Claude Code v2.1.335：mcp add --web、harness-audit、Interrupt hook",
+      "summary": "可把远程 MCP server 加为 claude.ai connector；harness-audit 查找为旧模型写的 harness 代码。默认 auto-compact 约 400K 为 ToolSift 二手说法。",
+      "note": "可把远程 MCP server 加为 claude.ai connector；harness-audit 查找为旧模型写的 harness 代码。默认 auto-compact 约 400K 为 ToolSift 二手说法。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "date": "2026-12-03",
+      "keywords": [
+        "Claude Code",
+        "MCP",
+        "harness"
+      ]
+    },
+    {
+      "topic": "Agent 框架",
+      "title": "CrewAI 1.15.48",
+      "summary": "跨轮保留工具调用、工具执行前审批、MCP HTTP 请求签名。",
+      "note": "跨轮保留工具调用、工具执行前审批、MCP HTTP 请求签名。",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.48",
+      "date": "2026-12-03",
+      "keywords": [
+        "CrewAI",
+        "审批",
+        "MCP"
+      ]
+    },
+    {
+      "topic": "Agent 协议与工具",
+      "title": "Ora 融资 7,500 万美元，帮网站适配 Agent",
+      "summary": "Tavily 联合创始人 Assaf Elovic 创立；联合创始人 Liad Yosef 参与创建 MCP Apps。",
+      "note": "Tavily 联合创始人 Assaf Elovic 创立；联合创始人 Liad Yosef 参与创建 MCP Apps。",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "date": "2026-12-02",
+      "keywords": [
+        "Ora",
+        "Agent 体验",
+        "融资"
+      ]
+    },
+    {
+      "topic": "小版本",
+      "title": "Codex CLI 0.175.0 alpha.5 到 alpha.14",
+      "summary": "过去 24 小时连发 10 个 alpha。",
+      "note": "过去 24 小时连发 10 个 alpha。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.14",
+      "date": "2026-12-03",
+      "keywords": [
+        "Codex CLI",
+        "预发布"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：NSA 后量子公告 1,609 分、862 条评论",
+      "summary": "焦点是否与格密码论文相关、多重加密方案，以及对“SI”一词的反感。",
+      "note": "焦点是否与格密码论文相关、多重加密方案，以及对“SI”一词的反感。",
+      "url": "https://news.ycombinator.com/item?id=50730738",
+      "date": "2026-12-02",
+      "keywords": [
+        "HN",
+        "NSA",
+        "PQC"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：Dwarkesh 文章 535 分、350 条评论",
+      "summary": "有人认为 RSI 危险前提夸张，有人认为对外发布成本论点薄弱。",
+      "note": "有人认为 RSI 危险前提夸张，有人认为对外发布成本论点薄弱。",
+      "url": "https://news.ycombinator.com/item?id=50735572",
+      "date": "2026-12-02",
+      "keywords": [
+        "HN",
+        "RSI",
+        "Dwarkesh"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "X：Tim Hua 反驳：公开 API 有内部模型没有的护栏",
+      "summary": "公开环境下观察到的行为不能代表内部 RSI 环境（仅见转发开头）。",
+      "note": "公开环境下观察到的行为不能代表内部 RSI 环境（仅见转发开头）。",
+      "url": "https://x.com/nicoup/status/2128247597420929486",
+      "date": "2026-12-02",
+      "keywords": [
+        "X",
+        "护栏",
+        "内部模型"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：Truss，为 Agent 写代码设计的语言",
+      "summary": "质疑者认为无模型在 Truss 上训练，已有契约式语言加约束解码更好。",
+      "note": "质疑者认为无模型在 Truss 上训练，已有契约式语言加约束解码更好。",
+      "url": "https://news.ycombinator.com/item?id=50733838",
+      "date": "2026-12-02",
+      "keywords": [
+        "HN",
+        "Truss",
+        "Agent 编程语言"
+      ]
+    }
+  ]
+}
