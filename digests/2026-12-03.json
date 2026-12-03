@@ -16,8 +16,8 @@
   ],
   "summary": "NSA 称前沿 SI 公司披露了影响现用密码的发现，要求立即迁移后量子密码；Dwarkesh 提议模型须公开部署 90 天才能用于 RSI；Perplexity 复盘 Cairn 驱动的自主 AI 攻击，Anthropic 发现 agentic code review 最会找逻辑漏洞；Ai2 发布真实网站 RL 训练的 MolmoWeb 2。",
   "image": {
-    "source_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-    "credit": "perplexity.ai",
+    "source_url": "https://www.anthropic.com/research/finding-logic-bugs",
+    "credit": "anthropic.com",
     "local_path": "assets/2026-12-03.jpg"
   },
   "items": [
