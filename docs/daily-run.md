@@ -2,6 +2,7 @@
 
 接手说明：本流程原由 Agent Research Bot 执行，自 2026-12-04 起由 Topic-research-bot 接手，规则不变。
 结果发到 Topic-research-bot 自己的聊天里给用户，不再发到 Agent Research Bot 的聊天。
+交接说明见根目录 [HANDOFF.md](../HANDOFF.md)。GitHub 是唯一可信来源，本流程不依赖任何 store 路径。
 
 ## 时间
 
