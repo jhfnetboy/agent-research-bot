@@ -10,6 +10,7 @@ DATE="${1:-$(TZ=Asia/Bangkok date +%F)}"
 PROJECT="${CF_PAGES_PROJECT:-agent-research-bot}"
 [ -f "digests/$DATE.json" ] || { echo "缺少 digests/$DATE.json，先写日报"; exit 1; }
 python3 -c "import json,sys; d=json.load(open('digests/$DATE.json')); assert d['date']=='$DATE' and d['items'], 'JSON 无效'; assert all(i.get('url') and i.get('date') for i in d['items']), '有条目缺链接或日期'"
+python3 scripts/validate_briefing.py briefing   # 每日简报 JSON（domain=agent）校验，不过就停
 python3 scripts/make_sources.py
 python3 scripts/fetch_image.py "$DATE" || true
 python3 site/build.py

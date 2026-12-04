@@ -1399,6 +1399,12 @@ def main() -> int:
             render_overview(overview, root_for(base, 2)),
         )
 
+    # 每日简报 JSON（Sin90 briefing 规范，domain=agent）：briefing/YYYY-MM-DD.json -> dist/briefing/
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+    from emit_briefing import emit_briefing  # noqa: E402
+
+    emit_briefing(Path(__file__).resolve().parent.parent / "briefing", out_dir, domain="agent")
+
     files = sum(1 for p in out_dir.rglob("*") if p.is_file())
     size = sum(p.stat().st_size for p in out_dir.rglob("*") if p.is_file())
     print(
