@@ -4,6 +4,8 @@
 
 优先级：P0 每天必抓；P1 每天抓，入选看相关度；P2 每周扫一遍或按需。
 
+来源说明（含复盘与保留理由）见文末，避免周一复盘时误删。
+
 ## 模型发布
 
 | 名称 | URL / RSS / API | 类型 | 用途 | 优先级 | 抓取方式 | 检测 |
@@ -25,7 +27,7 @@
 
 | 名称 | URL / RSS / API | 类型 | 用途 | 优先级 | 抓取方式 | 检测 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Google DeepMind Blog | https://deepmind.google/blog/ | 官方博客 | Gemini、AlphaProof 等研究与模型发布 | P0 | HTML 列表页抓取（RSS 当前解析失败） | 200 |
+| Google DeepMind Blog | https://deepmind.google/blog/ | 官方博客 | Gemini、AlphaProof 等研究与模型发布 | P0 | HTML 列表页抓取（2026-11-11 建站当天 RSS 解析失败，改为抓取文章列表页） | 200 |
 | arXiv API（cs.AI + agent） | https://export.arxiv.org/api/query?search_query=cat:cs.AI+AND+abs:agent&sortBy=submittedDate&max_results=50 | 论文源 | Agent 相关新论文 | P1 | Atom API | 200 |
 | Anthropic Safeguards Research | https://safeguards.anthropic.com/ | 官方博客 | Anthropic Safeguards 团队的 Agent 安全评测（如 Siren 沙箱逃逸）；2026-11-30 加入，替换 RSS 持续被限流的 Reddit r/ClaudeAI | P1 | HTML 抓取 | 未检测 |
 
@@ -43,14 +45,14 @@
 | Hugging Face Blog | https://huggingface.co/blog/feed.xml | 官方博客 | 开源模型、微调、TRL、数据集 | P1 | RSS | 200 |
 | arXiv cs.CL RSS | https://rss.arxiv.org/rss/cs.CL | 论文源 | LLM、RL、RAG 方向每日新论文 | P2 | RSS，按关键词过滤 | 200 |
 | TRL Releases | https://github.com/huggingface/trl/releases.atom | GitHub | GRPO、DPO 等 RL 与微调实现 | P1 | Atom | 200 |
-| Interconnects（Nathan Lambert） | https://www.interconnects.ai/feed | Newsletter | RLHF、RLVR、开源模型后训练分析 | P0 | RSS | 200 |
+| Interconnects（Nathan Lambert） | https://www.interconnects.ai/feed | Newsletter | RLHF、RLVR、开源模型后训练分析；2026-11-30 说明：周更，暂保留观察 | P0 | RSS | 200 |
 
 ## RAG 与向量数据库
 
 | 名称 | URL / RSS / API | 类型 | 用途 | 优先级 | 抓取方式 | 检测 |
 | --- | --- | --- | --- | --- | --- | --- |
-| LlamaIndex Releases | https://github.com/run-llama/llama_index/releases.atom | GitHub | RAG 框架版本更新 | P2 | Atom | 200 |
-| Qdrant Releases | https://github.com/qdrant/qdrant/releases.atom | GitHub | 向量库版本更新 | P2 | Atom | 200 |
+| LlamaIndex Releases | https://github.com/run-llama/llama_index/releases.atom | GitHub | RAG 框架版本更新；2026-11-30 说明：低频版本源，暂保留观察 | P2 | Atom | 200 |
+| Qdrant Releases | https://github.com/qdrant/qdrant/releases.atom | GitHub | 向量库版本更新；2026-11-30 说明：低频版本源，暂保留观察 | P2 | Atom | 200 |
 | Milvus Releases | https://github.com/milvus-io/milvus/releases.atom | GitHub | 向量库版本更新 | P2 | Atom | 200 |
 | Pinecone Blog | https://www.pinecone.io/blog/ | 官方博客 | 检索、RAG 实践与产品 | P2 | HTML 抓取 | 200 |
 
@@ -60,7 +62,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Anthropic Engineering | https://www.anthropic.com/engineering | 官方博客 | Claude Code、Agent SDK、工具调用的工程实践 | P0 | HTML 列表页抓取 | 200 |
 | LangGraph Releases | https://github.com/langchain-ai/langgraph/releases.atom | GitHub | LangGraph 版本更新 | P1 | Atom | 200 |
-| LangChain Blog | https://blog.langchain.com/ | 官方博客 | Agent 工程实践、评测、LangSmith | P1 | HTML 抓取（RSS 解析失败） | 200 |
+| LangChain Blog | https://blog.langchain.com/ | 官方博客 | Agent 工程实践、评测、LangSmith | P1 | HTML 抓取（2026-11-11 建站当天 RSS 解析失败，改为抓取文章列表页） | 200 |
 | OpenAI Agents SDK Releases | https://github.com/openai/openai-agents-python/releases.atom | GitHub | OpenAI Agents SDK 版本更新 | P0 | Atom / gh api | 200 |
 | Claude Agent SDK Releases | https://github.com/anthropics/claude-agent-sdk-python/releases.atom | GitHub | Claude Agent SDK 版本更新 | P0 | Atom / gh api | 200 |
 | Claude Code Releases | https://github.com/anthropics/claude-code/releases.atom | GitHub | Claude Code 版本与新能力 | P1 | Atom / gh api | 200 |
@@ -81,8 +83,8 @@
 | 名称 | URL / RSS / API | 类型 | 用途 | 优先级 | 抓取方式 | 检测 |
 | --- | --- | --- | --- | --- | --- | --- |
 | MCP Blog | https://blog.modelcontextprotocol.io/ | 官方博客 | MCP 规范与生态公告 | P0 | HTML 抓取 | 200 |
-| MCP 规范 Releases | https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom | GitHub | MCP 规范版本 | P0 | Atom | 200 |
-| A2A Releases | https://github.com/a2aproject/A2A/releases.atom | GitHub | Agent2Agent 协议版本 | P1 | Atom | 200 |
+| MCP 规范 Releases | https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom | GitHub | MCP 规范版本；2026-11-23 无产出，但属低频高价值来源，予以保留 | P0 | Atom | 200 |
+| A2A Releases | https://github.com/a2aproject/A2A/releases.atom | GitHub | Agent2Agent 协议版本；2026-11-23 无产出，但属低频高价值来源，予以保留 | P1 | Atom | 200 |
 | AWS Security Blog（Amazon Threat Intelligence） | https://aws.amazon.com/blogs/security/feed/ | 官方博客 | Agent 化攻击与防御的一手威胁情报（如 2026-11-20 Cairn 报告）；2026-11-23 替换近两周无产出的 verl Releases | P2 | RSS | 未检测 |
 
 ## 评测与基准
@@ -106,5 +108,26 @@
 | 名称 | URL / RSS / API | 类型 | 用途 | 优先级 | 抓取方式 | 检测 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Hacker News（Algolia API） | https://hn.algolia.com/api/v1/search?query=agent&tags=story | 社区 | 按关键词与分数筛选热门讨论 | P0 | JSON API，按 points 和时间过滤 | 200 |
-| Reddit r/LocalLLaMA | https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day | 社区 | 开源模型、本地推理、Agent 实测 | P1 | RSS（有频率限制，429 时改用 AINews 的 Reddit 汇总） | 200首次/429限流 |
+| Reddit r/LocalLLaMA | https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day | 社区 | 开源模型、本地推理、Agent 实测；2026-11-11 建站当天返回 429，社区部分改从 Latent Space AINews 转引并注明 | P1 | RSS（有频率限制，429 时改用 AINews 的 Reddit 汇总） | 200首次/429限流 |
 | X：研究者与评测（@karpathy @swyx @simonw @natolambert @omarsar0 @METR_Evals @ArtificialAnlys） | https://x.com/ArtificialAnlys | X 账号 | 第一手评测、实测与观点 | P1 | X API 用户时间线 + 关键词搜索 | X-API已核验 |
+
+## 来源说明
+
+以下按原 Agent Research Bot 2026-12-04 交接补记，避免周一复盘时误删。Stillflood AI Frontier Daily 尚未入列。
+
+### 2026-11-11 建站当天
+
+- Google DeepMind Blog 和 LangChain Blog 的 RSS 当时解析不了，改为抓取它们的文章列表页。
+- Reddit 当天返回 429，社区部分改从 Latent Space AINews 转引并注明。
+
+### 2026-11-16 第一次周一复盘
+
+- Qwen 官方博客 RSS 从 2025 年 9 月起没再更新，改为跟踪 Qwen 的 Hugging Face 页面和 X 账号。
+- AutoGen 进入维护期，从来源清单移除，换成 ToolSift Daily Agent News 的 RSS（汇总类二手来源，引用前先核对原文）。
+- 替换后总数仍为 50。
+
+### 2026-11-23 与 2026-11-30 复盘
+
+- 2026-11-30：Stillflood AI Frontier Daily 作为中国侧二手汇总使用，先观察质量再决定是否入列，尚无下文，后续周一复盘时要给去留决定。
+- 2026-11-30 说明：LlamaIndex、Qdrant 属低频版本源，Interconnects 为周更，暂保留观察。
+- MCP 规范和 A2A Releases 在 11-23 无产出，但属低频高价值来源，予以保留。

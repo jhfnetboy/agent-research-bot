@@ -39,7 +39,7 @@
       "area": "前沿实验室研究",
       "purpose": "Gemini、AlphaProof 等研究与模型发布",
       "priority": "P0",
-      "fetch": "HTML 列表页抓取（RSS 当前解析失败）",
+      "fetch": "HTML 列表页抓取（2026-11-11 建站当天 RSS 解析失败，改为抓取文章列表页）",
       "http_status_2026_11_11": "200"
     },
     {
@@ -209,7 +209,7 @@
       "area": "Agent 框架",
       "purpose": "Agent 工程实践、评测、LangSmith",
       "priority": "P1",
-      "fetch": "HTML 抓取（RSS 解析失败）",
+      "fetch": "HTML 抓取（2026-11-11 建站当天 RSS 解析失败，改为抓取文章列表页）",
       "http_status_2026_11_11": "200"
     },
     {
@@ -317,7 +317,7 @@
       "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom",
       "type": "GitHub",
       "area": "Agent 协议与工具",
-      "purpose": "MCP 规范版本",
+      "purpose": "MCP 规范版本；2026-11-23 无产出，但属低频高价值来源，予以保留",
       "priority": "P0",
       "fetch": "Atom",
       "http_status_2026_11_11": "200"
@@ -327,7 +327,7 @@
       "url": "https://github.com/a2aproject/A2A/releases.atom",
       "type": "GitHub",
       "area": "Agent 协议与工具",
-      "purpose": "Agent2Agent 协议版本",
+      "purpose": "Agent2Agent 协议版本；2026-11-23 无产出，但属低频高价值来源，予以保留",
       "priority": "P1",
       "fetch": "Atom",
       "http_status_2026_11_11": "200"
@@ -337,7 +337,7 @@
       "url": "https://github.com/run-llama/llama_index/releases.atom",
       "type": "GitHub",
       "area": "RAG 与向量数据库",
-      "purpose": "RAG 框架版本更新",
+      "purpose": "RAG 框架版本更新；2026-11-30 说明：低频版本源，暂保留观察",
       "priority": "P2",
       "fetch": "Atom",
       "http_status_2026_11_11": "200"
@@ -347,7 +347,7 @@
       "url": "https://github.com/qdrant/qdrant/releases.atom",
       "type": "GitHub",
       "area": "RAG 与向量数据库",
-      "purpose": "向量库版本更新",
+      "purpose": "向量库版本更新；2026-11-30 说明：低频版本源，暂保留观察",
       "priority": "P2",
       "fetch": "Atom",
       "http_status_2026_11_11": "200"
@@ -397,7 +397,7 @@
       "url": "https://www.interconnects.ai/feed",
       "type": "Newsletter",
       "area": "后训练",
-      "purpose": "RLHF、RLVR、开源模型后训练分析",
+      "purpose": "RLHF、RLVR、开源模型后训练分析；2026-11-30 说明：周更，暂保留观察",
       "priority": "P0",
       "fetch": "RSS",
       "http_status_2026_11_11": "200"
@@ -437,7 +437,7 @@
       "url": "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day",
       "type": "社区",
       "area": "社区",
-      "purpose": "开源模型、本地推理、Agent 实测",
+      "purpose": "开源模型、本地推理、Agent 实测；2026-11-11 建站当天返回 429，社区部分改从 Latent Space AINews 转引并注明",
       "priority": "P1",
       "fetch": "RSS（有频率限制，429 时改用 AINews 的 Reddit 汇总）",
       "http_status_2026_11_11": "200首次/429限流"

@@ -4,9 +4,13 @@ AI Agent 开发每日研究日报，以及它的 Cloudflare Pages 卡片站。�
 
 - 线上页面：https://agent-research-bot.pages.dev/
 - 时区：Asia/Bangkok（UTC+7），每天 10:00 前更新
+- 交接说明：[HANDOFF.md](HANDOFF.md)
+- 每日执行流程：[docs/daily-run.md](docs/daily-run.md)
 
 ## 目录
 
+- [HANDOFF.md](HANDOFF.md)：交接说明（规则、来源复盘、已知问题）
+- [docs/daily-run.md](docs/daily-run.md)：每日执行流程
 - `sources.md` / `sources.json`：信息源清单（由 `scripts/sources_data.py` 生成，改来源只改这个文件）
 - `preferences.md`：用户偏好（选题、长度、屏蔽话题等）
 - `digests/YYYY-MM-DD.md`：当天日报全文
