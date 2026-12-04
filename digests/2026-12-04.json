@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-04",
+  "coverage": "约 2026-12-03 上午至 2026-12-04 上午（Asia/Bangkok UTC+7），24 小时窗口，与 12-01 到 12-03 去重",
+  "keywords": [
+    "Agent harness",
+    "Freehand",
+    "ext",
+    "RSI",
+    "Discovery Loop",
+    "不变子空间问题",
+    "Lean 4",
+    "对齐评测",
+    "eval awareness",
+    "Gemini Interactions API",
+    "GLM-5.4",
+    "Flint 1.1"
+  ],
+  "summary": "Freehand 与 ext 给出 harness 设计的两种答案：少替模型做决定，或让 Agent 自写策略但先经 Z3 验证；Discovery Loop 融资 12 亿美元并自称已跑 5,000 多次自动改进循环；Claude 署名论文给出不变子空间问题反例并附 Lean 4 证明；OpenAI 说明如何度量对齐，承认评测意识逐代上升。",
+  "image": {
+    "source_url": "https://openai.com/index/how-we-measure-alignment",
+    "credit": "openai.com",
+    "local_path": "assets/2026-12-04.png"
+  },
+  "items": [
+    {
+      "topic": "重点：Agent harness",
+      "title": "Freehand：一个 bash 加自管记忆，全部 11 个设置胜过官方 harness",
+      "summary": "平均高 5.1 分、成本低 49%；低一档模型上官方 harness 重新胜出。",
+      "note": "平均高 5.1 分、成本低 49%；低一档模型上官方 harness 重新胜出。",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "date": "2026-12-03",
+      "keywords": [
+        "Freehand",
+        "Microsoft Research",
+        "harness"
+      ]
+    },
+    {
+      "topic": "重点：Agent harness",
+      "title": "ext：Agent 自写执行策略，Z3 验证后才加载",
+      "summary": "550 多次运行零违规；验证器作 RL 奖励使合规策略率从 12.5% 升到 97.8%。",
+      "note": "550 多次运行零违规；验证器作 RL 奖励使合规策略率从 12.5% 升到 97.8%。",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "date": "2026-12-01",
+      "keywords": [
+        "ext",
+        "eBPF",
+        "自改进 harness"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "Discovery Loop 12 亿美元种子轮，自称已跑 5,000 多次自动改进循环",
+      "summary": "Jeff Dean 等创立，43 人，Agent 改进自家模型与基础设施，数据均为自报。",
+      "note": "Jeff Dean 等创立，43 人，Agent 改进自家模型与基础设施，数据均为自报。",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "date": "2026-12-02",
+      "keywords": [
+        "Discovery Loop",
+        "Jeff Dean",
+        "RSI"
+      ]
+    },
+    {
+      "topic": "重点：RSI",
+      "title": "Reuters：Discovery Loop 融资报道",
+      "summary": "Radical 与 Khosla 领投，Alphabet 跟投。",
+      "note": "Radical 与 Khosla 领投，Alphabet 跟投。",
+      "url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+      "date": "2026-12-02",
+      "keywords": [
+        "融资",
+        "Discovery Loop"
+      ]
+    },
+    {
+      "topic": "重点：AI 做数学",
+      "title": "Claude 署名论文：不变子空间问题（ℓ²）的反例",
+      "summary": "Lean 4 证明合入 anthropics/formal-math，尚无独立专家公开核验。",
+      "note": "Lean 4 证明合入 anthropics/formal-math，尚无独立专家公开核验。",
+      "url": "https://github.com/anthropics/formal-math/pull/72",
+      "date": "2026-12-02",
+      "keywords": [
+        "不变子空间问题",
+        "Lean 4",
+        "Claude"
+      ]
+    },
+    {
+      "topic": "重点：对齐评测",
+      "title": "OpenAI：How we measure alignment",
+      "summary": "静态评测、部署观测、对抗审计三类方法；评测意识逐代上升。",
+      "note": "静态评测、部署观测、对抗审计三类方法；评测意识逐代上升。",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-03",
+      "keywords": [
+        "对齐评测",
+        "eval awareness",
+        "auditor agent"
+      ]
+    },
+    {
+      "topic": "Agent 工具",
+      "title": "Gemini API 支持对话中途改系统指令和工具",
+      "summary": "Interactions API 的 system_input 步骤，保留 prompt cache。",
+      "note": "Interactions API 的 system_input 步骤，保留 prompt cache。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03",
+      "keywords": [
+        "Gemini API",
+        "prompt cache",
+        "长程 Agent"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "GLM-5.4 开放 API",
+      "summary": "首个 Loop Transformer 旗舰，价格同 GLM-5.3，权重未发布。",
+      "note": "首个 Loop Transformer 旗舰，价格同 GLM-5.3，权重未发布。",
+      "url": "https://z.ai/blog/glm-5.4",
+      "date": "2026-12-02",
+      "keywords": [
+        "GLM-5.4",
+        "Loop Transformer"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "Recursive Flint 1.1 开放权重",
+      "summary": "40B 总参 2.5B 激活，Apache 2.0，SWE-bench Verified 76.6%。",
+      "note": "40B 总参 2.5B 激活，Apache 2.0，SWE-bench Verified 76.6%。",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "date": "2026-12-02",
+      "keywords": [
+        "Flint 1.1",
+        "开放权重",
+        "编码 Agent"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "SubQ Savant 1.4：4M 上下文稀疏注意力模型",
+      "summary": "每百万 token 输入 0.10 美元、输出 0.50 美元，公开预览。",
+      "note": "每百万 token 输入 0.10 美元、输出 0.50 美元，公开预览。",
+      "url": "https://subq.ai/introducing-subq-savant",
+      "date": "2026-12-02",
+      "keywords": [
+        "SubQ Savant",
+        "长上下文"
+      ]
+    },
+    {
+      "topic": "部署",
+      "title": "AWS AI Factories 引入 OpenAI 与 Anthropic 模型",
+      "summary": "客户自有数据中心内通过 Bedrock API 调用前沿模型。",
+      "note": "客户自有数据中心内通过 Bedrock API 调用前沿模型。",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+      "date": "2026-12-02",
+      "keywords": [
+        "AWS",
+        "本地部署",
+        "Bedrock"
+      ]
+    },
+    {
+      "topic": "模型发布",
+      "title": "Molmo 3：开放的 3D 理解视觉语言模型",
+      "summary": "4B 与 8B，权重、数据、代码全开放。",
+      "note": "4B 与 8B，权重、数据、代码全开放。",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "date": "2026-12-03",
+      "keywords": [
+        "Molmo 3",
+        "Ai2",
+        "VLM"
+      ]
+    },
+    {
+      "topic": "研究",
+      "title": "研究速览（二手）：Agent 组织方式、语义坍缩、GDPx RSI",
+      "summary": "据 AINews 汇总。",
+      "note": "据 AINews 汇总。",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "date": "2026-12-02",
+      "keywords": [
+        "多 Agent",
+        "GDPx",
+        "AINews"
+      ]
+    },
+    {
+      "topic": "Agent 框架",
+      "title": "Google ADK v2.16.0",
+      "summary": "GroundingPlugin、GridSearchAgentOptimizer、Markdown skill。",
+      "note": "GroundingPlugin、GridSearchAgentOptimizer、Markdown skill。",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
+      "date": "2026-12-03",
+      "keywords": [
+        "ADK",
+        "A2A"
+      ]
+    },
+    {
+      "topic": "Agent 工具",
+      "title": "Claude Code v2.1.336",
+      "summary": "企业控制台下发 hooks，Remote Control 回答 Agent 队友权限请求。",
+      "note": "企业控制台下发 hooks，Remote Control 回答 Agent 队友权限请求。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "date": "2026-12-03",
+      "keywords": [
+        "Claude Code"
+      ]
+    },
+    {
+      "topic": "小版本",
+      "title": "Codex CLI 0.174.0 与 CrewAI 1.15.49",
+      "summary": "维护与预发布版本。",
+      "note": "维护与预发布版本。",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "date": "2026-12-04",
+      "keywords": [
+        "Codex",
+        "CrewAI"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：Dwarkesh 内外部差距文章 854 分",
+      "summary": "持续发酵。",
+      "note": "持续发酵。",
+      "url": "https://news.ycombinator.com/item?id=50735572",
+      "date": "2026-12-02",
+      "keywords": [
+        "HN",
+        "Dwarkesh"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "HN：八家公司 PQC 联合声明 462 分",
+      "summary": "Amazon、Anthropic、Apple 等支持加速迁移。",
+      "note": "Amazon、Anthropic、Apple 等支持加速迁移。",
+      "url": "https://news.ycombinator.com/item?id=50740554",
+      "date": "2026-12-03",
+      "keywords": [
+        "HN",
+        "后量子密码"
+      ]
+    },
+    {
+      "topic": "社区",
+      "title": "X 与 Reddit（二手）：Dots、Discovery Loop、Ergo 体积讨论",
+      "summary": "据 AINews 汇总。",
+      "note": "据 AINews 汇总。",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "date": "2026-12-02",
+      "keywords": [
+        "X",
+        "Reddit"
+      ]
+    }
+  ]
+}
