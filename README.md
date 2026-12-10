@@ -1,5 +1,9 @@
 # Agent Research Bot
 
+> **本仓库已停止更新（最后一次提交 2026-12-04）。** 日报的源文件与发布脚本已迁移到私有 monorepo `jhfnetboy/topic-research` 的 `sites/agent/` 目录，此后的更新都在那里进行。线上站点 https://agent-research-bot.pages.dev/ 不变，照常每日更新。
+>
+> **This repository is no longer updated (last commit 2026-12-04).** The digest sources and publishing scripts moved to `sites/agent/` in the private monorepo `jhfnetboy/topic-research`. The live site https://agent-research-bot.pages.dev/ is unchanged and still updates daily.
+
 AI Agent 开发每日研究日报，以及它的 Cloudflare Pages 卡片站。结构借鉴 Ethereum Research Bot 的站点（build.py 由其复制后修改）。
 
 - 线上页面：https://agent-research-bot.pages.dev/
